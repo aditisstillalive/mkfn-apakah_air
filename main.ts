@@ -5,7 +5,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const ANSWER =
-  "Secara kimia sama, H2O semua; bedanya cuma di label, dan label itulah yang kamu bayar 20 ribu di bandara.";
+  "Sama, H2O semua; yang beda cuma labelnya, dan label itulah yang kamu bayar 20 ribu di bandara.";
 
 const MAX_CHARS = 140;
 
